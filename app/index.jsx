@@ -3,11 +3,11 @@ import { useRouter } from "expo-router";
 import {
   Dimensions,
   ImageBackground,
-  SafeAreaView,
   StyleSheet,
   Text,
   View,
 } from "react-native";
+import { SafeAreaView } from "react-native-safe-area-context";
 import Button from "../components/button";
 
 const { height, width } = Dimensions.get("screen");
@@ -54,7 +54,7 @@ const styles = StyleSheet.create({
   content: {
     flex: 1,
     justifyContent: "flex-end",
-    paddingBottom: 40,
+    paddingBottom: 30,
   },
   textContainer: {
     paddingHorizontal: 20,

@@ -7,13 +7,13 @@ import {
   FlatList,
   Image,
   ImageBackground,
-  SafeAreaView,
   StyleSheet,
   Text,
   TextInput,
   TouchableOpacity,
   View,
 } from "react-native";
+import { SafeAreaView } from "react-native-safe-area-context";
 import { coffeeData } from "../../components/coffeeData";
 
 const categories = ["All Coffee", "Machiato", "Latte", "Americano"];
@@ -152,6 +152,8 @@ const styles = StyleSheet.create({
   container: {
     flex: 1,
     backgroundColor: "#fff",
+    paddingTop: -40,
+    paddingBottom: -30,
   },
   header: {
     paddingHorizontal: 20,

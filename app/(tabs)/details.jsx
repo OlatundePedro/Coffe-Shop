@@ -3,13 +3,13 @@ import { useLocalSearchParams, useRouter } from "expo-router";
 import { useState } from "react";
 import {
   Image,
-  SafeAreaView,
   ScrollView,
   StyleSheet,
   Text,
   TouchableOpacity,
   View,
 } from "react-native";
+import { SafeAreaView } from "react-native-safe-area-context";
 import { coffeeData } from "../../components/coffeeData";
 
 const sizes = ["S", "M", "L"];
@@ -158,7 +158,7 @@ const styles = StyleSheet.create({
     justifyContent: "space-between",
     paddingHorizontal: 20,
     paddingVertical: 16,
-    marginTop: 55,
+    marginTop: 20,
   },
   topBarTitle: {
     fontSize: 20,
@@ -173,7 +173,7 @@ const styles = StyleSheet.create({
     width: "100%",
     height: 260,
     borderRadius: 20,
-    marginTop: 10,
+    marginTop: 5,
   },
   nameRow: {
     flexDirection: "row",
@@ -272,7 +272,7 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "space-between",
     paddingHorizontal: 20,
-    paddingVertical: 16,
+    paddingVertical: 5,
     borderTopWidth: 1,
     borderTopColor: "#eee",
   },

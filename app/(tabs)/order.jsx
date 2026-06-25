@@ -6,7 +6,6 @@ import {
   KeyboardAvoidingView,
   Modal,
   Platform,
-  SafeAreaView,
   ScrollView,
   StyleSheet,
   Text,
@@ -14,6 +13,7 @@ import {
   TouchableOpacity,
   View,
 } from "react-native";
+import { SafeAreaView } from "react-native-safe-area-context";
 import { coffeeData } from "../../components/coffeeData";
 
 // Default to first coffee if no params passed
@@ -327,7 +327,7 @@ const styles = StyleSheet.create({
     justifyContent: "space-between",
     paddingHorizontal: 20,
     paddingVertical: 16,
-    marginTop: 55,
+    marginTop: 20,
   },
   topBarTitle: {
     fontSize: 20,
@@ -529,7 +529,7 @@ const styles = StyleSheet.create({
     paddingVertical: 16,
     borderTopWidth: 1,
     borderTopColor: "#eee",
-    marginBottom: 35,
+    marginBottom: 15,
   },
   orderButton: {
     backgroundColor: "#C67C4E",
