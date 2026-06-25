@@ -16,7 +16,6 @@ import {
 import { SafeAreaView } from "react-native-safe-area-context";
 import { coffeeData } from "../../components/coffeeData";
 
-// Default to first coffee if no params passed
 const DEFAULT_COFFEE = coffeeData[0];
 
 const Order = () => {
@@ -28,7 +27,6 @@ const Order = () => {
   const subtitle = params.subtitle ?? DEFAULT_COFFEE.subtitle;
   const price = parseFloat(params.price ?? DEFAULT_COFFEE.price);
 
-  // Look up image by id
   const coffee = coffeeData.find((c) => c.id === id) ?? DEFAULT_COFFEE;
 
   const [deliveryType, setDeliveryType] = useState("deliver");
@@ -116,7 +114,6 @@ const Order = () => {
           </TouchableOpacity>
         </View>
 
-        {/* Delivery Address */}
         <Text style={styles.sectionTitle}>Delivery Address</Text>
         <Text style={styles.addressTitle}>{address.title}</Text>
         <Text style={styles.addressSubtitle}>{address.subtitle}</Text>
@@ -152,7 +149,6 @@ const Order = () => {
 
         <View style={styles.divider} />
 
-        {/* Item Row — now dynamic */}
         <View style={styles.itemRow}>
           <Image style={styles.itemImage} source={coffee.image} />
           <View style={styles.itemInfo}>
@@ -178,7 +174,6 @@ const Order = () => {
 
         <View style={styles.divider} />
 
-        {/* Discount */}
         <TouchableOpacity style={styles.discountRow}>
           <View style={styles.discountLeft}>
             <Ionicons name="pricetag-outline" size={18} color="#E8754A" />
@@ -187,7 +182,6 @@ const Order = () => {
           <Ionicons name="chevron-forward" size={18} color="#999" />
         </TouchableOpacity>
 
-        {/* Payment Summary — now dynamic */}
         <Text style={styles.sectionTitle}>Payment Summary</Text>
         <View style={styles.summaryRow}>
           <Text style={styles.summaryLabel}>Price</Text>
@@ -202,7 +196,6 @@ const Order = () => {
         </View>
       </ScrollView>
 
-      {/* Order Button — total now dynamic */}
       <View style={styles.bottomBar}>
         <View style={styles.paymentRow}>
           <View style={styles.paymentLeft}>
@@ -225,7 +218,6 @@ const Order = () => {
         </TouchableOpacity>
       </View>
 
-      {/* Edit Address Modal */}
       <Modal visible={showAddressModal} animationType="slide" transparent>
         <KeyboardAvoidingView
           behavior={Platform.OS === "ios" ? "padding" : "height"}
@@ -274,7 +266,6 @@ const Order = () => {
         </KeyboardAvoidingView>
       </Modal>
 
-      {/* Add / Edit Note Modal */}
       <Modal visible={showNoteModal} animationType="slide" transparent>
         <KeyboardAvoidingView
           behavior={Platform.OS === "ios" ? "padding" : "height"}

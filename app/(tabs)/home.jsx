@@ -30,7 +30,6 @@ const Home = () => {
         <Text style={styles.ratingText}>★ {item.rating}</Text>
       </View>
 
-      {/* Heart icon — navigates to Details */}
       <TouchableOpacity
         style={styles.heartButton}
         onPress={() =>
@@ -95,7 +94,6 @@ const Home = () => {
           </TouchableOpacity>
         </View>
 
-        {/* Promo Banner */}
         <ImageBackground
           style={styles.promoBanner}
           imageStyle={styles.promoBannerImage}
@@ -121,7 +119,7 @@ const Home = () => {
             data={categories}
             horizontal
             keyExtractor={(item) => item}
-            showsHorizontalScrollIndicator={false}
+            showsHorizontalScrollIndicator={true}
             contentContainerStyle={styles.categoryList}
             renderItem={({ item }) => (
               <TouchableOpacity

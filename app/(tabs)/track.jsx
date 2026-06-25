@@ -9,26 +9,24 @@ const Track = () => {
 
   return (
     <View style={styles.container}>
-      {/* Map Area */}
       <View style={styles.mapArea}>
         <MapView
           provider={PROVIDER_GOOGLE}
           style={styles.mapImage}
           initialRegion={{
-            latitude: -6.2088, // any coordinates you want
+            latitude: -6.2088,
             longitude: 106.8456,
             latitudeDelta: 0.01,
             longitudeDelta: 0.01,
           }}
-          scrollEnabled={false} // optional: locks the map
+          scrollEnabled={true}
           zoomEnabled={true}
         >
-          {/* Single delivery pin */}
           <Marker
             coordinate={{ latitude: -6.2088, longitude: 106.8456 }}
             title="Delivery Location"
             description="Jl. Kpg Sutoyo"
-            pinColor="#E8754A"
+            pinColor="#C67C4E"
           />
         </MapView>
 
@@ -44,7 +42,6 @@ const Track = () => {
         </TouchableOpacity>
       </View>
 
-      {/* Bottom Sheet — unchanged */}
       <View style={styles.sheet}>
         <View style={styles.handle} />
         <Text style={styles.timeLeft}>10 minutes left</Text>
@@ -86,7 +83,6 @@ const Track = () => {
   );
 };
 
-// styles unchanged from your original
 const styles = StyleSheet.create({
   container: { flex: 1, backgroundColor: "#fff" },
   mapArea: { height: "60%", backgroundColor: "#EFEFEF" },
