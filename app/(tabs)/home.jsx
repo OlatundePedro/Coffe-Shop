@@ -119,7 +119,7 @@ const Home = () => {
             data={categories}
             horizontal
             keyExtractor={(item) => item}
-            showsHorizontalScrollIndicator={true}
+            showsHorizontalScrollIndicator={false}
             contentContainerStyle={styles.categoryList}
             renderItem={({ item }) => (
               <TouchableOpacity
